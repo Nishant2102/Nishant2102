@@ -6,7 +6,7 @@
 
 ## About Me
 I'm a B.Tech student at IIT Jodhpur passionate about ML and Web Dev. I enjoy reading anime and love to work on exciting projects.
-- You can Find my resume [here](https://my-portfolio-ojif6x3pn-nishant2102s-projects.vercel.app/)
+- You can Find my portfolio [here](https://my-portfolio-ojif6x3pn-nishant2102s-projects.vercel.app/)
 
 ## 🔧 Technologies & Tools
 - Programming Languages: Python, C, C++, HTML/CSS
