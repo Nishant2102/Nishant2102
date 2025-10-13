@@ -14,8 +14,8 @@ I'm a B.Tech student at IIT Jodhpur passionate about ML and Web Dev. I enjoy rea
 - Tools & Software: VS Code, Git
 
 ## 🌱 I’m currently learning
-- DL
-- Full-stack development
+- Langchain and LangGraph
+- Fast Api
 
 ## 📈 Contributions
 ![Nishant's GitHub Contributions](https://github-readme-streak-stats.herokuapp.com/?user=Nishant2102)
@@ -24,7 +24,7 @@ I'm a B.Tech student at IIT Jodhpur passionate about ML and Web Dev. I enjoy rea
 ![Nishant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nishant2102&show_icons=true&theme=radical)
 
 ## 📫 How to reach me
-- Email: [b22ch017@iitj.ac.in]
+- Email: [nishantshw2102@gmail.com]
 - LinkedIn: [Nishant Sharma](https://www.linkedin.com/in/nishantsharma2102)
 
 ⭐️ From [Nishant Sharma](https://github.com/Nishant2102)
