@@ -1,33 +1,28 @@
-<img src="https://drive.google.com/uc?export=view&id=1bWzQduI9fPA7W9X5SvUS9hnAnMC0zC5F" alt="Banner Image" style="width:100%;">
+# Nishant Sharma
 
-[![GitHub followers](https://img.shields.io/github/followers/Nishant2102?label=Follow&style=social)](https://github.com/Nishant2102)
+I build Java web applications and machine learning tools. I graduated in Chemical Engineering from IIT Jodhpur and am studying Advanced Computing at C-DAC Pune. At IIT Roorkee, I worked on a soft robotic arm that combined sensor feedback, computer vision and a Unity VR interface.
 
-![Profile views](https://komarev.com/ghpvc/?username=Nishant2102&style=flat-square)
+[Portfolio](https://nishant2102.github.io/My_Portfolio/) · [Résumé](https://nishant2102.github.io/My_Portfolio/resume.html) · [LinkedIn](https://www.linkedin.com/in/nishantsharma2102) · [Email](mailto:nishantshw2102@gmail.com)
 
-## About Me
-I'm a B.Tech student at IIT Jodhpur passionate about ML and Web Dev. I enjoy reading anime and love to work on exciting projects.
-- You can Find my portfolio [here](https://my-portfolio-ojif6x3pn-nishant2102s-projects.vercel.app/)
+## Selected projects
 
-## 🔧 Technologies & Tools
-- Programming Languages: Python, C, C++, HTML/CSS
-- Frameworks & Libraries: sklearn, numpy
-- Tools & Software: VS Code, Git
+| Project | What to look for |
+| --- | --- |
+| [Product knowledge assistant](https://github.com/Nishant2102/RAG-Based-Assistant-Platform) | FAISS retrieval, T5 question answering and tested routing for model numbers and arithmetic |
+| [Sales forecasting](https://github.com/Nishant2102/Sales-Forecasting) | A Streamlit app that predicts from uploaded data and measures error on later dates |
+| [CodeForge](https://github.com/Nishant2102/CodeForge) | A LangGraph workflow for planning and drafting a software project |
+| [ExpressiveShift](https://github.com/Nishant2102/ExpressiveShift) | Experiments with facial attributes in a variational autoencoder's latent space |
+| [BuildConnect](https://github.com/Nishant2102/buildconnect-platform) | A marketplace prototype built with React, TypeScript and Supabase |
+| [Java web applications](https://github.com/Nishant2102/Java-Servlet-Apps) | Servlet, Spring Boot and Hibernate examples with MySQL |
 
-## 🌱 I’m currently learning
-- Langchain and LangGraph
-- Fast Api
+## Tools I use
 
-## 📈 Contributions
-![Nishant's GitHub Contributions](https://github-readme-streak-stats.herokuapp.com/?user=Nishant2102)
+- **Programming** · Java, Python, C++, C, JavaScript and SQL
+- **Backend** · Spring Boot, Hibernate, Node.js, Express, MySQL and MongoDB
+- **Machine learning** · PyTorch, TensorFlow, scikit-learn, FAISS and Hugging Face Transformers
+- **Analytics** · pandas, NumPy and Tableau
+- **Development** · Git, Linux, Maven, Docker, Selenium and Jenkins
 
-## 📊 GitHub Stats
-![Nishant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nishant2102&show_icons=true&theme=radical)
+## More work
 
-## 📫 How to reach me
-- Email: [nishantshw2102@gmail.com]
-- LinkedIn: [Nishant Sharma](https://www.linkedin.com/in/nishantsharma2102)
-
-⭐️ From [Nishant Sharma](https://github.com/Nishant2102)
-
----
-
+[HR analytics](https://github.com/Nishant2102/HR-Dashboard) · [Marketing campaign analysis](https://github.com/Nishant2102/Data_Driven_Revenue_Optimization) · [Timetable generator](https://github.com/Nishant2102/TimeTable-Generator) · [Data structures in Java](https://github.com/Nishant2102/DSA_in_JAVA)
