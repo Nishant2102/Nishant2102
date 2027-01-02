@@ -98,16 +98,9 @@ For practice I keep separate folders for [linked lists](https://github.com/Nisha
 
 </details>
 
-### Problem solving
+### [LeetCode activity](https://leetcode.com/u/6Xnq2sx0Xb/)
 
-<p align="center">
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/snake.svg" width="786" alt="View my LeetCode profile · Snake animation of the 52 weeks ending 2 Jan 2027"></a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/difficulty.svg" width="388" alt="91 solved · 46 Easy, 43 Medium and 2 Hard"></a>
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/trophies.svg" width="388" alt="Personal milestones · First Hard solved, 12-day streak and 31 active days"></a>
-</p>
+<a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/leetcode.svg" width="100%" alt="LeetCode activity for the 52 weeks ending 2 January 2027"></a>
 
 ### GitHub activity
 

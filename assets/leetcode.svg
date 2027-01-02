@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 829 109" width="829" height="109" role="img" aria-labelledby="title">
+  <title id="title">LeetCode activity for the 52 weeks ending 2 January 2027</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="13" height="13" rx="2.5" fill="#161b22"/>
+    </pattern>
+  </defs>
+  <rect width="829" height="109" fill="url(#grid)"/>
+  <rect x="480" y="16" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="480" y="32" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="480" y="48" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="480" y="64" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="480" y="80" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="480" y="96" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="496" y="0" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="496" y="16" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="496" y="32" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="640" y="64" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="656" y="32" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="656" y="64" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="656" y="96" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="752" y="48" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="768" y="32" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="768" y="48" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="768" y="64" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="784" y="0" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="784" y="48" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="784" y="64" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="784" y="80" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="784" y="96" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="800" y="0" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="800" y="16" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="800" y="32" width="13" height="13" rx="2.5" fill="#0e4429"/>
+  <rect x="800" y="48" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="800" y="64" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="800" y="80" width="13" height="13" rx="2.5" fill="#26a641"/>
+  <rect x="800" y="96" width="13" height="13" rx="2.5" fill="#006d32"/>
+  <rect x="816" y="0" width="13" height="13" rx="2.5" fill="#39d353"/>
+  <rect x="816" y="48" width="13" height="13" rx="2.5" fill="#006d32"/>
+</svg>
