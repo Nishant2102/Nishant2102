@@ -101,19 +101,13 @@ For practice I keep separate folders for [linked lists](https://github.com/Nisha
 ### Problem solving
 
 <p align="center">
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img width="560" alt="LeetCode problems solved by difficulty, ranking and activity heatmap" src="https://leetcard.jacoblin.cool/6Xnq2sx0Xb?theme=dark&amp;ext=heatmap"></a>
-  <br>
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/">My LeetCode profile ↗</a>
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/snake.svg" width="786" alt="View my LeetCode profile · Snake animation of the 52 weeks ending 2 Jan 2027"></a>
 </p>
-
-<details>
-<summary><b>Contest stats</b></summary>
 
 <p align="center">
-  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img width="560" alt="LeetCode contest history and rating" src="https://leetcard.jacoblin.cool/6Xnq2sx0Xb?theme=dark&amp;ext=contest"></a>
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/difficulty.svg" width="388" alt="91 solved · 46 Easy, 43 Medium and 2 Hard"></a>
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img src="./assets/trophies.svg" width="388" alt="Personal milestones · First Hard solved, 12-day streak and 31 active days"></a>
 </p>
-
-</details>
 
 ### GitHub activity
 
