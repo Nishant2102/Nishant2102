@@ -90,11 +90,17 @@ Click an icon to see where I've used it.
 </p>
 
 <details>
-<summary><b>What I'm learning at C-DAC</b></summary>
+<summary><b>What I’ve learned at C-DAC</b></summary>
 
-I started with [servlets](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/FirstWebApp) and [JDBC](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/ShoppingWebApp). I'm now working through [Hibernate](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/ShoppingAppHibernate) and [Spring Boot](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/RestSpringBoot).
+**Coursework**
 
-For practice I keep separate folders for [linked lists](https://github.com/Nishant2102/DSA_in_JAVA/tree/main/MergeLinkedList), [trees](https://github.com/Nishant2102/DSA_in_JAVA/tree/main/BinarySearchTree) and [sorting](https://github.com/Nishant2102/DSA_in_JAVA/tree/main/Sorting).
+- C++ programming and object-oriented programming with Java
+- Algorithms and data structures using Java
+- Operating systems and software development methodologies
+- Database technologies and Microsoft .NET
+- Web programming technologies and web-based Java programming
+
+I built a [parking fee calculator](https://github.com/Nishant2102/CPP-Mini-Projects/tree/main/Parking_Management_System) in C++ and used method overloading in a [Java calculator](https://github.com/Nishant2102/Java-Projects/tree/main/Calculator_API/src). I also built two versions of a shopping app to compare how [JDBC](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/ShoppingWebApp) and [Hibernate](https://github.com/Nishant2102/Java-Servlet-Apps/tree/main/ShoppingAppHibernate) handle database queries.
 
 </details>
 
