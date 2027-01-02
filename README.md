@@ -98,6 +98,23 @@ For practice I keep separate folders for [linked lists](https://github.com/Nisha
 
 </details>
 
+### Problem solving
+
+<p align="center">
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img width="560" alt="LeetCode problems solved by difficulty, ranking and activity heatmap" src="https://leetcard.jacoblin.cool/6Xnq2sx0Xb?theme=dark&amp;ext=heatmap"></a>
+  <br>
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/">My LeetCode profile ↗</a>
+</p>
+
+<details>
+<summary><b>Contest stats</b></summary>
+
+<p align="center">
+  <a href="https://leetcode.com/u/6Xnq2sx0Xb/"><img width="560" alt="LeetCode contest history and rating" src="https://leetcard.jacoblin.cool/6Xnq2sx0Xb?theme=dark&amp;ext=contest"></a>
+</p>
+
+</details>
+
 ### GitHub activity
 
 <p align="center">
